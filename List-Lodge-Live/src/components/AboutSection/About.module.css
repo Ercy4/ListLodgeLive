@@ -1,0 +1,56 @@
+.aboutSection {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 88px;
+  background-color: white;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.left {
+  flex: 1;
+  min-width: 250px;
+  max-width: 400px;
+}
+
+.left h3 {
+  font-size: 1.6rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  color: #111;
+}
+
+.left p {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+.center img {
+  width: 300px;
+  height: auto;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  min-width: 250px;
+  max-width: 350px;
+}
+
+.stat h4 {
+  font-size: 1.6rem;
+  color: #000;
+  margin: 0;
+}
+
+.stat p {
+  font-size: 0.95rem;
+  color: #444;
+  margin: 0.3rem 0 0 0;
+}

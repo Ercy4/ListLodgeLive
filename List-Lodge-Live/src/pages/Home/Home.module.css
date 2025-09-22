@@ -1,0 +1,213 @@
+.header {
+  background-color: black;
+  color: white;
+  padding-bottom: 6rem;
+  position: relative;
+  text-align: center;
+}
+
+.heroText {
+  margin-top: 3rem;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.highlight {
+  color: purple;
+}
+
+.backgroundSection {
+  height: 550px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: 1;
+}
+
+.bannerImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+  display: block;
+}
+
+.position-relative {
+  position: relative;
+  z-index: 0;
+}
+
+.searchBarWrapper {
+  position: absolute;
+  bottom: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%;
+  max-width: 900px;
+  z-index: 10;
+}
+
+.featuredPropertiesWrapper {
+  background-color: #fff;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-top: 60px;
+}
+
+.listingHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.listingHeader h2 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-top: 0.5rem;
+}
+
+.tabButtons {
+  display: flex;
+  gap: 1.2rem;
+}
+
+.tabButtons button {
+  background: none;
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0.5rem 0;
+  color: #333;
+  position: relative;
+}
+
+.tabButtons button:hover {
+  color: purple;
+}
+
+.tabButtons .active {
+  color: black;
+  font-weight: 700;
+}
+
+.tabButtons .active::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  height: 2px;
+  width: 100%;
+  background-color: black;
+  border-radius: 1px;
+}
+
+.whySection {
+  display: flex;
+  width: 100vw;
+  max-width: 100%;
+  background-color: #f1f1f1;
+  padding: 0;
+  position: relative;
+  height: 676px;
+  box-sizing: border-box;
+}
+
+.leftContent { 
+  flex: 1;
+  max-width: calc(100vw - 720px);
+  padding-left: 88px;
+  padding-right: 60px;
+  box-sizing: border-box;
+  position: relative;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.subheading {
+  position: absolute;
+  top: 64px; 
+  left: 88px;
+  font-size: 22px;
+  font-weight: 600;
+  margin: 0;
+  color: #333;
+  z-index: 10;
+}
+
+.leftContent h2 {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 2rem;
+  color: #111;
+  position: absolute;
+  top: 90px;
+  left: 88px;
+
+}
+
+.featureCards {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+  display: flex;
+  gap: 1rem;
+  padding: 1.5rem 2rem;
+  width: 720px;
+  max-width: 720px;
+  box-sizing: border-box;
+  z-index: 100;
+}
+
+.featureCard {
+  flex: 1;
+  display: flex;
+  gap: 0.8rem;
+  align-items: flex-start;
+  border-right: 1px solid #ccc;
+  padding-right: 1rem;
+  min-width: 180px;
+}
+
+.featureCard:last-child {
+  border-right: none;
+  padding-right: 0;
+}
+
+.featureCard img {
+  width: 32px;
+  height: 32px;
+}
+
+.featureCard h3 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.featureCard p {
+  margin-top: 0.2rem;
+  font-size: 0.9rem;
+  color: #444;
+}
+
+.rightImage {
+  width: 720px;
+  height: 676px;
+  overflow: hidden;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.rightImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0;
+}
